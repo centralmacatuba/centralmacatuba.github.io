@@ -19,7 +19,7 @@ Mexer na raiz deste repo não afeta esses subcaminhos. Não apague este reposit�
 
 ## Espelhos
 
-Este repo também é a origem das implantações espelho em `centralmacatuba.vercel.app` e `centralmacatuba.pages.dev`; com o redirect na raiz, elas passam a redirecionar para o site principal também.
+Este repo também é a origem das implantações espelho `centralmacatuba.vercel.app` (Vercel), `centralmacatuba.pages.dev` (Cloudflare Pages) e `centralmacatuba.netlify.app` (Netlify) — verificados em 26/12/2026 redirecionando para o site principal junto com a raiz. O Firebase Hosting de mesmo nome (`centralmacatuba.web.app`) não é espelho deste repo: serve a documentação da API pública.
 
 ## Declaração institucional
 
