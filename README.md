@@ -16,12 +16,18 @@ Subcaminhos de outros repositórios da organização são publicados neste mesmo
 - `centralmacatuba.github.io/api-publica-docs/` — documentação da API pública
 - `centralmacatuba.github.io/websocket-monitor/` — réplica do monitor de WebSocket
 - `centralmacatuba.github.io/servicos-jogos/` — páginas dos jogos
+- `centralmacatuba.github.io/cli-docs/` — documentação da CLI (redireciona para `cli.centralmacatuba.qzz.io`)
+- `centralmacatuba.github.io/mcp/` — documentação do MCP (redireciona para `docs.mcp.centralmacatuba.qzz.io`)
+- `centralmacatuba.github.io/id-docs/` — documentação do CM ID (redireciona para `docs.id.centralmacatuba.qzz.io`)
+- `centralmacatuba.github.io/api-sdk/` — documentação do SDK da API (redireciona para `sdk.centralmacatuba.qzz.io`)
+- `centralmacatuba.github.io/status/` — página de status (redireciona para `status.centralmacatuba.qzz.io`)
+- `centralmacatuba.github.io/status-host/` — página de status do HOST (redireciona para `status.host.centralmacatuba.qzz.io`)
 
 Mexer na raiz deste repo não afeta esses subcaminhos. Não apague este repositório nem renomeie o namespace sem migrar antes quem depende dele.
 
 ## Espelhos
 
-Este repo também é a origem das implantações espelho `centralmacatuba.vercel.app` (Vercel), `centralmacatuba.pages.dev` (Cloudflare Pages) e `centralmacatuba.netlify.app` (Netlify) — verificados em 26/12/2026 redirecionando para o site principal junto com a raiz. O Firebase Hosting de mesmo nome (`centralmacatuba.web.app` / `centralmacatuba.firebaseapp.com`) passa a servir o mesmo redirect a partir de `firebase.json` neste repo, após o primeiro deploy.
+Este repo também é a origem das implantações espelho `centralmacatuba.vercel.app` (Vercel), `centralmacatuba.pages.dev` (Cloudflare Pages) e `centralmacatuba.netlify.app` (Netlify) — verificados em 26/12/2026 redirecionando para o site principal junto com a raiz. O Firebase Hosting de mesmo nome (`centralmacatuba.web.app` / `centralmacatuba.firebaseapp.com`) serve o mesmo redirect a partir de `firebase.json` neste repo — verificado em 26/12/2026 após o primeiro deploy.
 
 ## Declaração institucional
 
