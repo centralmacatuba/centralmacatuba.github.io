@@ -1,6 +1,6 @@
 # Central Macatuba — GitHub Pages (namespace)
 
-Este repositório é o dono do namespace GitHub Pages da organização, `centralmacatuba.github.io`. Ele **não** é mais um site institucional: desde 26/12/2026 a raiz apenas redireciona para o site principal.
+Este repositório é o dono do namespace GitHub Pages da organização, `central-macatuba.github.io`. Ele **não** é mais um site institucional: desde 26/12/2026 a raiz apenas redireciona para o site principal.
 
 ## O que este repo faz hoje
 
@@ -13,15 +13,15 @@ Este repositório é o dono do namespace GitHub Pages da organização, `central
 
 Subcaminhos de outros repositórios da organização são publicados neste mesmo host e não podem quebrar, por exemplo:
 
-- `centralmacatuba.github.io/api-publica-docs/` — documentação da API pública
-- `centralmacatuba.github.io/websocket-monitor/` — réplica do monitor de WebSocket
-- `centralmacatuba.github.io/servicos-jogos/` — páginas dos jogos
-- `centralmacatuba.github.io/cli-docs/` — documentação da CLI (redireciona para `cli.centralmacatuba.qzz.io`)
-- `centralmacatuba.github.io/mcp/` — documentação do MCP (redireciona para `docs.mcp.centralmacatuba.qzz.io`)
-- `centralmacatuba.github.io/id-docs/` — documentação do CM ID (redireciona para `docs.id.centralmacatuba.qzz.io`)
-- `centralmacatuba.github.io/api-sdk/` — documentação do SDK da API (redireciona para `sdk.centralmacatuba.qzz.io`)
-- `centralmacatuba.github.io/status/` — página de status (redireciona para `status.centralmacatuba.qzz.io`)
-- `centralmacatuba.github.io/status-host/` — página de status do HOST (redireciona para `status.host.centralmacatuba.qzz.io`)
+- `central-macatuba.github.io/api-publica-docs/` — documentação da API pública
+- `central-macatuba.github.io/websocket-monitor/` — réplica do monitor de WebSocket
+- `central-macatuba.github.io/servicos-jogos/` — páginas dos jogos
+- `central-macatuba.github.io/cli-docs/` — documentação da CLI (redireciona para `cli.centralmacatuba.qzz.io`)
+- `central-macatuba.github.io/mcp/` — documentação do MCP (redireciona para `docs.mcp.centralmacatuba.qzz.io`)
+- `central-macatuba.github.io/id-docs/` — documentação do CM ID (redireciona para `docs.id.centralmacatuba.qzz.io`)
+- `central-macatuba.github.io/api-sdk/` — documentação do SDK da API (redireciona para `sdk.centralmacatuba.qzz.io`)
+- `central-macatuba.github.io/status/` — página de status (redireciona para `status.centralmacatuba.qzz.io`)
+- `central-macatuba.github.io/status-host/` — página de status do HOST (redireciona para `status.host.centralmacatuba.qzz.io`)
 
 Mexer na raiz deste repo não afeta esses subcaminhos. Não apague este repositório nem renomeie o namespace sem migrar antes quem depende dele.
 
